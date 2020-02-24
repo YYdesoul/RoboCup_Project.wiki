@@ -14,7 +14,7 @@
 
 ## C. Motion
 
-### I. Units conversing and distance calculating
+### I. Units Conversing and Distance Calculating
 
 **24.02.2020**
 
