@@ -1,3 +1,3 @@
 Welcome to the RoboCup_Project wiki!
 
-[Journal](full-URL-of-wiki-page)
+[Journal](https://github.com/YYdesoul/RoboCup_Project/wiki/Journal)
