@@ -1,6 +1,7 @@
 ## A. General
 
 **26.02.2020**
+
 designed sequence- and class-diagram
 
 ## B. Perception
