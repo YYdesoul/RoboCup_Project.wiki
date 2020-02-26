@@ -4,6 +4,8 @@
 
 designed sequence- and class-diagram
 
+begin to build the number recognition model
+
 ## B. Perception
 
 ### I. Image Pre-processing
