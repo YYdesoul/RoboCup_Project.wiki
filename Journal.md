@@ -4,9 +4,15 @@
 
 designed sequence- and class-diagram
 
+## B. Perception
+
+**27.02.2020**
+
 begin to build the number recognition model
 
-## B. Perception
+**28.02.2020**
+
+built the first edition of the number recognition model
 
 ### I. Image Pre-processing
 
