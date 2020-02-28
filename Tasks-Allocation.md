@@ -2,7 +2,7 @@
 
 ### I. Number recognition (Yu)
 
-Build a CNN model to recognize the number
+Build a CNN model to recognise the number
 
 ### II. Images Pre-processing(Jonathan)
 
@@ -12,7 +12,7 @@ Slice the number paper from the captured image and calculate the size of the pap
 
 ### I. Units conversion(Xueting, Philipp)
 
-Convert the unit pixel to mini-meter, in order to calculate the angles.
+Convert the unit pixel to millimetre, in order to calculate the angles.
 
 ### II. Number Pointer(Ruochen)
 
