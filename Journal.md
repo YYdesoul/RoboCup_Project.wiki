@@ -50,6 +50,8 @@ Changed code into a class, which processes given images and optimized values. Ad
 
 Changed selection of paper. Previously it was checked if the papers length of opposite edges and the aspect ratio were under a fixed threshold. Now a threshold in relation to the paper size is used insted. This means that small objects are no longer falsely identified as a paper. When disabling the check if the paper has a minimum size, the false positive rate is at nearly 0 in the test environment, while before over 20 small objects were detected, which were no papers.
 
+Also added processing for the cut image. Previously the found paper was cut out of the input image, now it is processed with gray scale -> bilateral filtering -> adaptive threshold afterwards, so that the output shows the number with high contrast. Since the paper is one colored, this method works well.
+
 ### II. Number  Recognition
 
 **26.02.2020**
