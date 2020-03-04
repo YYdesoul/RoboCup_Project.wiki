@@ -52,6 +52,14 @@ Changed selection of paper. Previously it was checked if the papers length of op
 
 Also added processing for the cut image. Previously the found paper was cut out of the input image, now it is processed with gray scale -> bilateral filtering -> adaptive threshold afterwards, so that the output shows the number with high contrast. Since the paper is one colored, this method works well.
 
+**03.03.2020**
+
+Worked on other machiene and tried to get number prediction working with the paper detection. Some issues showed up, but generally it appears to be working.
+
+**04.03.2020**
+
+Improved cut image processing. The colors are now inverted, as the number prediction learned with a white number on black ground. Also noise was reduced, especially on the edge of the image, which should increase prediction.
+
 ### II. Number  Recognition
 
 **26.02.2020**
