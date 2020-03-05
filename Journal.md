@@ -60,6 +60,10 @@ Worked on other machiene and tried to get number prediction working with the pap
 
 Improved cut image processing. The colors are now inverted, as the number prediction learned with a white number on black ground. Also noise was reduced, especially on the edge of the image, which should increase prediction.
 
+**05.03.2020**
+
+Created class, which combines paper detection and number recognition. Tested both and both seem to work well together.
+
 ### II. Number  Recognition
 
 **26.02.2020**
