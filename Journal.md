@@ -64,6 +64,10 @@ Improved cut image processing. The colors are now inverted, as the number predic
 
 Created class, which combines paper detection and number recognition. Tested both and both seem to work well together.
 
+**10.03.2020**
+
+Added distance calculation and paper position calculation to the perception module.
+
 ### II. Number  Recognition
 
 **26.02.2020**
@@ -73,6 +77,13 @@ Created class, which combines paper detection and number recognition. Tested bot
 ### I. Units Conversing and Distance Calculating
 
 **26.02.2020**
+
+**09.03.2020**
+
+Implemented distance and position calculation of a detected paper on an image.
+The distance calculation is done by calculating the length of a line from the robot to the center point of the paper. For that the camera angle of the robots camera is used together with a line, which is created by abstracting that the whole images distance is the same as the paper. Like that a triangle is created and the distance can be calculated. With this method it is fairly accurate. The position of the paper is then calculated using the distance of the paper, the camera angle and the position of the paper on the image. Using the trigonomic functions the position can be calculated.
+
+The received coordinates are in reference to the cameras position. The transformation to the torso coordinate system can be achieved by multiplying with a matrix, which transforms vectors from camera to torso system. (This is WIP at time of writing)
 
 ### II. Number Pointer
 
